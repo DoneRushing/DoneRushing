@@ -10,16 +10,12 @@
 
 ## Hall of Honors
 
-<div align="center"><img src="./assets/honors-emblems-v3.png" width="100%" alt="HTB CAPE, HTB CPTS, CRTO and HTB CWES certifications"/></div>
+<div align="center"><img src="./assets/honors-vector.svg" width="100%" alt="HTB CAPE, HTB CPTS, CRTO and HTB CWES certifications"/></div>
 
 ## Technical Focus
 
 <div align="center"><img src="./assets/focus.png" width="100%" alt="Active Directory, red team operations, web exploitation and methodology"/></div>
 
-
-## Theater of Operations
-
-<div align="center"><img src="./assets/operations-map.svg" width="100%" alt="Offensive operations map: Active Directory, Red Team Ops and Web Exploitation"/></div>
 
 <!-- Add additional certifications, bug bounty hall-of-fame entries, CTF placements and research below. -->
 
