@@ -1,4 +1,4 @@
-<div align="center"><img src="./assets/banner.svg" width="100%" alt="DoneRushing — Offensive Security"/></div>
+<div align="center"><img src="./assets/banner-flipped.png" width="100%" alt="DoneRushing — Offensive Security"/></div>
 
 <div align="center"><img src="./assets/terminal.svg" width="100%" alt="Operator profile"/></div>
 
