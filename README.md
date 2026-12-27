@@ -1,7 +1,5 @@
 <div align="center"><img src="./assets/banner.svg" width="100%" alt="DoneRushing — Offensive Security"/></div>
 
-<table><tr><td width="165" align="center"><img src="./assets/avatar.jpg" width="145" alt="Alexandre le Grand"/></td><td valign="middle"><h2>Alexandre · DoneRushing</h2><p><b>Pentester · Offensive Security · Red Team Operations</b></p><p><sub>Think strategically. Move deliberately. Document everything.</sub></p><p><img src="https://img.shields.io/badge/OFFENSIVE_SECURITY-D5AD62?style=flat-square&labelColor=15171d" alt=""/> <img src="https://img.shields.io/badge/RED_TEAM-B52B35?style=flat-square&labelColor=15171d" alt=""/> <img src="https://img.shields.io/badge/ACTIVE_DIRECTORY-D5AD62?style=flat-square&labelColor=15171d" alt=""/></p></td></tr></table>
-
 <div align="center"><img src="./assets/terminal.svg" width="100%" alt="Profil opérateur"/></div>
 
 ## ⚔ Hall of Honors
@@ -36,4 +34,4 @@
 
 </div>
 
-<!-- Artwork: "Le Passage du Granique" (1665), Charles Le Brun, public domain. Portrait: Alexander the Great, Clark Art Institute. -->
+<!-- Artworks: Entry of Alexander into Babylon, Charles Le Brun, public domain; Alexander the Great portrait, Clark Art Institute. -->
