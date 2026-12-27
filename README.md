@@ -12,7 +12,7 @@
 
 ## Technical Focus
 
-<div align="center"><img src="./assets/focus.svg" width="100%" alt="Active Directory, red team operations, web exploitation and methodology"/></div>
+<div align="center"><img src="./assets/focus.png" width="100%" alt="Active Directory, red team operations, web exploitation and methodology"/></div>
 
 <!-- Add additional certifications, bug bounty hall-of-fame entries, CTF placements and research below. -->
 
