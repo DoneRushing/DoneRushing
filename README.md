@@ -1,7 +1,5 @@
 <div align="center"><img src="./assets/banner-flipped.png" width="100%" alt="DoneRushing — Offensive Security"/></div>
 
-<div align="center"><img src="./assets/monogram.svg" width="90" alt="DoneRushing emblem"/></div>
-
 <div align="center"><img src="./assets/terminal.svg" width="100%" alt="Operator profile"/></div>
 
 ## Hall of Fame & Rankings
@@ -10,14 +8,11 @@
 
 ## Hall of Honors
 
-<div align="center"><img src="./assets/honors-vector.svg" width="100%" alt="HTB CAPE, HTB CPTS, CRTO and HTB CWES certifications"/></div>
+<div align="center"><img src="./assets/honors-v4-clean.png" width="100%" alt="CAPE, CPTS, CRTO and CWES certifications"/></div>
 
 ## Technical Focus
 
-<div align="center"><img src="./assets/focus.png" width="100%" alt="Active Directory, red team operations, web exploitation and methodology"/></div>
-
-
-<!-- Add additional certifications, bug bounty hall-of-fame entries, CTF placements and research below. -->
+<div align="center"><img src="./assets/focus.png" width="100%" alt="Active Directory, Red Team Operations, Web Exploitation and Methodology"/></div>
 
 <br><div align="center">
 
@@ -27,4 +22,4 @@
 
 </div>
 
-<!-- Artwork: Entry of Alexander into Babylon, Charles Le Brun, public domain. -->
+<!-- Artwork: Alexander the Great battle painting supplied by the profile owner. -->
