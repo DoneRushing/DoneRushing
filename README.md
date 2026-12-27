@@ -4,7 +4,7 @@
 
 ## Hall of Fame & Rankings
 
-<div align="center"><img src="./assets/achievements.svg" width="100%" alt="Hall of Fame VA and Hack The Box Top 100 in 2025"/></div>
+<div align="center"><img src="./assets/achievements.svg" width="100%" alt="Department of Veterans Affairs Hall of Fame and Hack The Box Top 100 in 2025"/></div>
 
 ## Hall of Honors
 
