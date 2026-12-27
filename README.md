@@ -8,7 +8,7 @@
 
 ## Hall of Honors
 
-<div align="center"><img src="./assets/honors-emblems-small.png" width="100%" alt="CAPE, CPTS, CRTO and CWES certifications"/></div>
+<div align="center"><img src="./assets/honors-final-v3.png" width="100%" alt="CAPE, CPTS, CRTO and CWES certifications"/></div>
 
 ## Technical Focus
 
