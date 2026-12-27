@@ -1,37 +1,27 @@
 <div align="center"><img src="./assets/banner.svg" width="100%" alt="DoneRushing — Offensive Security"/></div>
 
-<div align="center"><img src="./assets/terminal.svg" width="100%" alt="Profil opérateur"/></div>
+<div align="center"><img src="./assets/terminal.svg" width="100%" alt="Operator profile"/></div>
 
-## ⚔ Hall of Honors
+## Hall of Fame & Rankings
 
-<div align="center"><img src="./assets/honors.svg" width="100%" alt="CAPE CPTS CRTO CWES"/></div>
+<div align="center"><img src="./assets/achievements.svg" width="100%" alt="Hall of Fame VA and Hack The Box Top 100 in 2025"/></div>
 
-## 🏛 Palmarès
+## Hall of Honors
 
-<div align="center"><img src="./assets/palmares.svg" width="100%" alt="Palmarès offensive security"/></div>
+<div align="center"><img src="./assets/honors.svg" width="100%" alt="HTB CAPE, HTB CPTS, CRTO and HTB CWES certifications"/></div>
 
-<!-- Ajoute ici les autres certifications, classements HTB, CTF et distinctions. -->
+## Technical Focus
 
-## ⚔ Arsenal & Domaines
+<div align="center"><img src="./assets/focus.svg" width="100%" alt="Active Directory, red team operations, web exploitation and methodology"/></div>
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=linux,python,powershell,bash,git,docker,burp&perline=7" alt="Outils et technologies"/><br><br>
-<sub>ACTIVE DIRECTORY · RED TEAM · PENETRATION TESTING · WEB EXPLOITATION · LATERAL MOVEMENT · PRIVILEGE ESCALATION</sub>
-</div>
-
-## 📡 Telemetry
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DoneRushing&show_icons=true&hide_border=true&theme=transparent&bg_color=0B0D11&title_color=D5AD62&icon_color=B52B35&text_color=ECE8DF&ring_color=D5AD62" alt="Statistiques GitHub"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DoneRushing&layout=compact&hide_border=true&theme=transparent&bg_color=0B0D11&title_color=D5AD62&text_color=ECE8DF&langs_count=6" alt="Langages principaux"/>
-</div>
+<!-- Add additional certifications, bug bounty hall-of-fame entries, CTF placements and research below. -->
 
 <br><div align="center">
 
 ### *“Fortune favors the prepared operator.”*
 
-<sub>OFFENSIVE SECURITY · METHODOLOGY · DISCIPLINE</sub>
+<sub>OFFENSIVE SECURITY · RED TEAM OPERATIONS · EXPLOITATION RESEARCH</sub>
 
 </div>
 
-<!-- Artworks: Entry of Alexander into Babylon, Charles Le Brun, public domain; Alexander the Great portrait, Clark Art Institute. -->
+<!-- Artwork: Entry of Alexander into Babylon, Charles Le Brun, public domain. -->
